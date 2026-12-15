@@ -1,0 +1,8 @@
+label,kg,access,growth,contract_rate,cap_share,compact_m,relief_call,relief_each
+Base,3,charge,False,310,1.00000000,169.95400000,20,6
+No access charge,3,free,False,310,1.00000000,169.95400000,20,6
+No 20 ft on compact routes,3,restrict,False,310,1.00000000,169.95400000,20,6
+Heavy parcels,6,charge,False,310,1.00000000,169.95400000,20,6
+Volume +20%,3,charge,True,310,1.00000000,169.95400000,20,6
+Costly backup,3,charge,False,465,1.00000000,169.95400000,20,6
+Tight fleet cap,3,charge,False,310,0.60000000,169.95400000,20,6

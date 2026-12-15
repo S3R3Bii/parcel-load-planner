@@ -37,7 +37,7 @@ jobs:
           code = [cell for cell in notebook.cells if cell.cell_type == "code"]
           assert [cell.execution_count for cell in code] == list(range(1, len(code) + 1))
           assert all(o.output_type != "error" for cell in code for o in cell.outputs)
-          assert sum("image/png" in o.get("data", {}) for cell in code for o in cell.outputs) == 5
+          assert sum("image/png" in o.get("data", {}) for cell in code for o in cell.outputs) == 9
           for cell in code:
               cell.outputs = []
               cell.execution_count = None
@@ -52,6 +52,7 @@ jobs:
                   pd.read_csv(Path("results") / name),
                   rtol=1e-7, atol=1e-7, obj=name,
               )
+          assert len(list((project / "figures").glob("*.png"))) == 9
           for path in (project / "figures").glob("*.png"):
               assert (Path("figures") / path.name).read_bytes().startswith(b"\x89PNG")
           assert Path("parcel-loading-report.pdf").read_bytes().startswith(b"%PDF")
