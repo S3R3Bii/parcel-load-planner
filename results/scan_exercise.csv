@@ -1,0 +1,8 @@
+scan,piece,lane,depth_cm,zone_index,instruction,loading_blockers,observed_stop_after_replay
+1,P1,48,14.00000000,0,Place at front,0,72
+2,P2,48,16.30000000,33,Place at front,0,29
+3,P3,48,15.80000000,12,Place behind P2,1,64
+4,P4,48,14.70000000,10,Place at front,0,81
+5,P5,48,14.00000000,25,Place at front,0,93
+6,P6,48,15.90000000,10,Place behind P5,1,81
+7,P7,48,15.90000000,29,Place at front,0,90

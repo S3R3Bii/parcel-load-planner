@@ -1,0 +1,4 @@
+policy,front_to_back
+Zone order,P1 P6 P4 P3 P5 P7 P2
+Active learned rule,P7 P5 P6 P4 P2 P3 P1
+Front-load,P7 P6 P5 P4 P3 P2 P1

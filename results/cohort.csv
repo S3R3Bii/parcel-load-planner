@@ -1,0 +1,5 @@
+split,first_date,last_date,available,sampled,invalid_sequences,usable
+train,2018-07-19,2018-08-08,3545,3545,0,3545
+validation,2018-08-09,2018-08-14,1336,200,0,200
+test,2018-08-15,2018-08-26,1231,400,0,400
+follow_up,2018-08-15,2018-08-26,831,831,0,831
